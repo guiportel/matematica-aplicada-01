@@ -1,2 +1,1 @@
-# matematica-aplicada-01
-matematica 2 
+# Matem-tica-aplicada
